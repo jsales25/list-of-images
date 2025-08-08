@@ -1,0 +1,60 @@
+/* style.css */
+html, body {
+  height: 100vh;
+  font-family: 'Public Sans', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+li img {
+  width: 100%;
+  height: auto;
+}
+
+.card {
+    position: relative;
+}
+
+.texto {
+    position: absolute;
+    bottom: 40px;
+    left: 25px;
+    color: white;
+}
+
+span {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+p {
+    font-size: 17px;
+    font-weight: 300;
+}
+
+@media (max-width: 767px) {
+  body {
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding: 45px 20px;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+}
